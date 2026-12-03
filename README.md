@@ -1,7 +1,7 @@
 # BSF_genomics_pipeline
 Analysis scripts, pipelines, and data processing code for the study “Human activity shapes the current global distribution of wild and captive black soldier flies (Hermetia illucens)”. This repository includes workflows for WGS data processing, variant filtering, genotype imputation, and population genomic analyses
 
-## 📄 Publication
+## 📄 Publications
 
 Muchina P. et al. (2026). Human-mediated dispersal and breeding reshape global genomic patterns in black soldier flies. Genomics, 118, 111208. https://doi.org/10.1016/j.ygeno.2026.111208
 
