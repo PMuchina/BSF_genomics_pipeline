@@ -5,6 +5,9 @@ Analysis scripts, pipelines, and data processing code for the study “Human act
 
 Muchina P. et al. (2026). Human-mediated dispersal and breeding reshape global genomic patterns in black soldier flies. Genomics, 118, 111208. https://doi.org/10.1016/j.ygeno.2026.111208
 
+Muchina P. et al. (2026). A haplotype reference panel and genotype imputation framework for the black soldier fly (Hermetia illucens). Genomics, 118, 111206. https://doi.org/10.1016/j.ygeno.2026.111206
+
+
 ## 📁 Repository Structure
 
 ```
